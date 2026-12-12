@@ -1,7 +1,7 @@
 {
   "version": 8,
   "client": "10.9.2",
-  "updatedAt": "2026-12-12T14:00:20.033Z",
+  "updatedAt": "2026-12-12T17:24:49.595Z",
   "settings": {
     "theme": "light"
   },
@@ -5297,6 +5297,20 @@
         "createdAt": "2026-12-10T21:38:13.418Z",
         "updatedAt": "2026-12-10T21:38:13.418Z",
         "cashSplits": []
+      },
+      {
+        "date": "2026-12-12",
+        "amount": 16000,
+        "note": "",
+        "cashSplits": [
+          {
+            "personId": "person_1795628700378",
+            "amount": 16000
+          }
+        ],
+        "id": "rev-mxkoq8qo-m5bofi",
+        "createdAt": "2026-12-12T17:24:45.889Z",
+        "updatedAt": "2026-12-12T17:24:45.889Z"
       }
     ],
     "settings": {
@@ -5316,11 +5330,11 @@
       },
       {
         "name": "Hakima",
-        "balance": 5000,
+        "balance": 21000,
         "note": "",
         "id": "person_1795628700378",
         "createdAt": "2026-11-25T17:45:00.379Z",
-        "updatedAt": "2026-12-11T09:43:19.099Z"
+        "updatedAt": "2026-12-12T17:24:45.889Z"
       },
       {
         "name": "moh",
