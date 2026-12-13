@@ -1,7 +1,7 @@
 {
   "version": 8,
   "client": "10.9.2",
-  "updatedAt": "2026-12-13T10:05:14.990Z",
+  "updatedAt": "2026-12-13T10:23:56.287Z",
   "settings": {
     "theme": "light"
   },
@@ -572,6 +572,17 @@
         "id": "exp-mxisrdw8-3v8sor",
         "createdAt": "2026-12-11T09:42:05.336Z",
         "updatedAt": "2026-12-11T09:42:05.336Z"
+      },
+      {
+        "categoryId": "tools",
+        "amount": 3440,
+        "date": "2026-12-13",
+        "note": "plaque et seport",
+        "isTransfer": false,
+        "linkedInvestmentId": null,
+        "id": "exp-mxlohy04-4331zr",
+        "createdAt": "2026-12-13T10:06:04.901Z",
+        "updatedAt": "2026-12-13T10:06:04.901Z"
       }
     ],
     "investments": [
