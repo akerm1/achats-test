@@ -1,7 +1,7 @@
 {
   "version": 8,
   "client": "10.9.2",
-  "updatedAt": "2026-12-14T11:05:30.403Z",
+  "updatedAt": "2026-12-14T11:05:41.135Z",
   "settings": {
     "theme": "light"
   },
@@ -583,17 +583,6 @@
         "id": "exp-mxlohy04-4331zr",
         "createdAt": "2026-12-13T10:06:04.901Z",
         "updatedAt": "2026-12-13T10:06:04.901Z"
-      },
-      {
-        "categoryId": "gas",
-        "amount": 5000,
-        "date": "2026-12-14",
-        "note": "versement moumouh total 2027 est 1milion",
-        "isTransfer": false,
-        "linkedInvestmentId": null,
-        "id": "exp-mxn6250o-q43frz",
-        "createdAt": "2026-12-14T11:05:26.760Z",
-        "updatedAt": "2026-12-14T11:05:26.760Z"
       }
     ],
     "investments": [
@@ -5429,6 +5418,7 @@
     "bills|bill-mxiwmgsa-1v23h4": 1796988626586,
     "bills|bill-mxixn8au-61eqg3": 1796990828085,
     "bills|bill-mxixyknl-k9qhyr": 1796991868317,
-    "bills|bill-mxiz5w6z-l5ywib": 1796992945489
+    "bills|bill-mxiz5w6z-l5ywib": 1796992945489,
+    "exp.expenses|exp-mxn6250o-q43frz": 1797246337748
   }
 }
