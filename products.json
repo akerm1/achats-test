@@ -1,7 +1,7 @@
 {
   "version": 8,
   "client": "10.9.8",
-  "updatedAt": "2026-12-17T17:17:06.729Z",
+  "updatedAt": "2026-12-17T17:17:53.064Z",
   "settings": {
     "theme": "light"
   },
@@ -318,6 +318,19 @@
       "paidAt": "2026-12-17T17:16:54.614Z",
       "createdAt": "2026-12-17T17:16:54.614Z",
       "updatedAt": "2026-12-17T17:16:54.614Z"
+    },
+    {
+      "supplier": "Aghilas",
+      "amount": 25950,
+      "photo": "",
+      "photoHQ": "",
+      "note": "",
+      "status": "pending",
+      "date": "2026-12-16",
+      "id": "bill-mxrtok8k-xib33s",
+      "paidAt": null,
+      "createdAt": "2026-12-17T17:17:48.788Z",
+      "updatedAt": "2026-12-17T17:17:48.788Z"
     }
   ],
   "expenses": {
