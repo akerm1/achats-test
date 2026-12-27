@@ -1,7 +1,7 @@
 {
   "version": 8,
   "client": "10.9.8",
-  "updatedAt": "2026-12-27T11:26:08.232Z",
+  "updatedAt": "2026-12-27T14:23:38.878Z",
   "settings": {
     "theme": "light"
   },
@@ -733,6 +733,17 @@
         "id": "exp-mxxewtqr-6c7iwx",
         "createdAt": "2026-12-21T15:10:57.172Z",
         "updatedAt": "2026-12-21T15:10:57.172Z"
+      },
+      {
+        "categoryId": "car",
+        "amount": 5200,
+        "date": "2026-12-27",
+        "note": "vidange et graissage",
+        "isTransfer": false,
+        "linkedInvestmentId": null,
+        "id": "exp-my5xuv2z-oulbxe",
+        "createdAt": "2026-12-27T14:23:27.707Z",
+        "updatedAt": "2026-12-27T14:23:27.707Z"
       }
     ],
     "investments": [
