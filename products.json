@@ -1,7 +1,7 @@
 {
   "version": 8,
   "client": "10.9.8",
-  "updatedAt": "2026-12-28T14:26:19.105Z",
+  "updatedAt": "2026-12-28T14:26:58.226Z",
   "settings": {
     "theme": "light"
   },
@@ -757,6 +757,17 @@
         "id": "exp-my5xuv2z-oulbxe",
         "createdAt": "2026-12-27T14:23:27.707Z",
         "updatedAt": "2026-12-27T14:23:27.707Z"
+      },
+      {
+        "categoryId": "transfer",
+        "amount": 63000,
+        "date": "2026-12-28",
+        "note": "morad",
+        "isTransfer": false,
+        "linkedInvestmentId": null,
+        "id": "exp-my7df3dt-gkv649",
+        "createdAt": "2026-12-28T14:26:52.002Z",
+        "updatedAt": "2026-12-28T14:26:52.002Z"
       }
     ],
     "investments": [
