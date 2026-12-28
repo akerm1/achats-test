@@ -1,7 +1,7 @@
 {
   "version": 8,
   "client": "10.9.8",
-  "updatedAt": "2026-12-28T14:29:06.141Z",
+  "updatedAt": "2026-12-28T14:31:17.610Z",
   "settings": {
     "theme": "light"
   },
@@ -768,6 +768,17 @@
         "id": "exp-my7df3dt-gkv649",
         "createdAt": "2026-12-28T14:26:52.002Z",
         "updatedAt": "2026-12-28T14:26:52.002Z"
+      },
+      {
+        "categoryId": "labor",
+        "amount": 30000,
+        "date": "2026-12-28",
+        "note": "salim décembre",
+        "isTransfer": false,
+        "linkedInvestmentId": null,
+        "id": "exp-my7dkom2-k0g85h",
+        "createdAt": "2026-12-28T14:31:12.794Z",
+        "updatedAt": "2026-12-28T14:31:12.794Z"
       }
     ],
     "investments": [
