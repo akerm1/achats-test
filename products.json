@@ -1,7 +1,7 @@
 {
   "version": 8,
   "client": "10.9.8",
-  "updatedAt": "2026-12-30T09:06:10.955Z",
+  "updatedAt": "2026-12-30T09:07:34.744Z",
   "settings": {
     "theme": "light"
   },
@@ -790,6 +790,17 @@
         "id": "exp-my9wub72-33jh0f",
         "createdAt": "2026-12-30T09:06:07.022Z",
         "updatedAt": "2026-12-30T09:06:07.022Z"
+      },
+      {
+        "categoryId": "car",
+        "amount": 7780,
+        "date": "2026-12-30",
+        "note": "Pompe injection",
+        "isTransfer": false,
+        "linkedInvestmentId": null,
+        "id": "exp-my9ww2vn-jf0srs",
+        "createdAt": "2026-12-30T09:07:29.555Z",
+        "updatedAt": "2026-12-30T09:07:29.555Z"
       }
     ],
     "investments": [
