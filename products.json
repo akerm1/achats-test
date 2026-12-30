@@ -1,7 +1,7 @@
 {
   "version": 8,
   "client": "10.9.8",
-  "updatedAt": "2026-12-30T18:37:32.779Z",
+  "updatedAt": "2026-12-30T18:37:47.837Z",
   "settings": {
     "theme": "light"
   },
@@ -5766,6 +5766,20 @@
         "id": "rev-my9wrnv4-fnofoe",
         "createdAt": "2026-12-30T09:04:03.472Z",
         "updatedAt": "2026-12-30T09:04:03.472Z"
+      },
+      {
+        "date": "2026-12-30",
+        "amount": 18000,
+        "note": "",
+        "cashSplits": [
+          {
+            "personId": "person_1795628700378",
+            "amount": 18000
+          }
+        ],
+        "id": "rev-myah99bk-yqx2sd",
+        "createdAt": "2026-12-30T18:37:36.752Z",
+        "updatedAt": "2026-12-30T18:37:36.752Z"
       }
     ],
     "settings": {
