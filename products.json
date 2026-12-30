@@ -1,7 +1,7 @@
 {
   "version": 8,
   "client": "10.9.8",
-  "updatedAt": "2026-12-30T09:04:08.884Z",
+  "updatedAt": "2026-12-30T09:06:10.955Z",
   "settings": {
     "theme": "light"
   },
@@ -779,6 +779,17 @@
         "id": "exp-my7dkom2-k0g85h",
         "createdAt": "2026-12-28T14:31:12.794Z",
         "updatedAt": "2026-12-28T14:31:12.794Z"
+      },
+      {
+        "categoryId": "gas",
+        "amount": 2000,
+        "date": "2026-12-30",
+        "note": "",
+        "isTransfer": false,
+        "linkedInvestmentId": null,
+        "id": "exp-my9wub72-33jh0f",
+        "createdAt": "2026-12-30T09:06:07.022Z",
+        "updatedAt": "2026-12-30T09:06:07.022Z"
       }
     ],
     "investments": [
